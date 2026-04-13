@@ -1,0 +1,10 @@
+{
+  "name": "fizzly",
+  "version": "1.0.0",
+  "description": "A two-agent design team that analyzes interfaces for UI/UX and copy issues, then generates corrected artifacts.",
+  "author": {
+    "name": "mjaftueshem"
+  },
+  "repository": "https://github.com/mjaftueshem/fizzly-plugin",
+  "license": "MIT"
+}
