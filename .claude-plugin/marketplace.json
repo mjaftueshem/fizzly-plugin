@@ -1,0 +1,18 @@
+{
+  "name": "fizzly-marketplace",
+  "description": "Local marketplace for the Fizzly plugin",
+  "owner": {
+    "name": "mjaftueshem"
+  },
+  "plugins": [
+    {
+      "name": "fizzly",
+      "description": "A two-agent design team that analyzes interfaces for UI/UX and copy issues, then generates corrected artifacts.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "mjaftueshem"
+      }
+    }
+  ]
+}
